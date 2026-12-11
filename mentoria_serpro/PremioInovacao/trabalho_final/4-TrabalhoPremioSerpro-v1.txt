@@ -1,0 +1,570 @@
+
+Folha de rosto
+Título do trabalho
+Programa contínuo de mentoria em cidadania digital e tecnologia aplicada para inclusão social e melhoria de empregabilidade
+Tema: Tema 2 – Transformação Digital para Clientes e Cidadãos
+Assunto: Inclusão e Letramento Digital
+Autor: [NOME RESTRITO PARA AVALIAÇÃO ANÔNIMA]
+Minicurrículo: [CURRÍCULO RESTRITO PARA AVALIAÇÃO ANÔNIMA]
+
+Resumo
+A transformação digital ampliou significativamente a oferta de serviços públicos e oportunidades de acesso à informação. Entretanto, parcela relevante da população brasileira ainda enfrenta dificuldades para utilizar tecnologias digitais de forma autônoma, segura e produtiva. Nesse contexto, este trabalho propõe a estruturação de um programa contínuo de mentoria em cidadania digital e tecnologia aplicada, concebido como modelo institucional replicável para promoção da inclusão digital, fortalecimento da cidadania e melhoria da empregabilidade.
+A proposta utiliza ativos já disponíveis no Serpro, como a plataforma Serpro Cidadão Digital, infraestrutura física existente e conhecimento técnico de seus empregados, articulando esses recursos com uma metodologia baseada em trilhas formativas, mentoria personalizada e acompanhamento contínuo dos participantes. O modelo busca superar limitações observadas em ações pontuais de capacitação, incorporando mecanismos de apoio individualizado, avaliação de resultados e melhoria contínua.
+A fundamentação teórica apoia-se em contribuições relacionadas à sociedade em rede, cibercultura, educação emancipadora, desenvolvimento de capacidades e tecnologia social, compreendendo a inclusão digital como processo que envolve acesso, uso qualificado e apropriação crítica das tecnologias.
+Como resultado esperado, o programa pretende ampliar a autonomia digital dos participantes, fortalecer competências relacionadas à cidadania digital e à empregabilidade, desenvolver habilidades socioemocionais em mentores voluntários e consolidar um modelo sustentável de impacto social alinhado às estratégias institucionais do Serpro, aos princípios ESG e aos Objetivos de Desenvolvimento Sustentável da Agenda 2030.
+Palavras-chave: inclusão digital; letramento digital; cidadania digital; empregabilidade; tecnologia social; mentoria; transformação digital; voluntariado técnico; ESG; impacto social.
+
+Sumário
+    1. Introdução 
+        ? 1.1 Inclusão digital, cidadania e desenvolvimento de capacidades 
+    2. Justificativa e alinhamento estratégico 
+        ? 2.1 Conexão com a agenda ESG 
+        ? 2.2 Alinhamento com o planejamento estratégico do Serpro 
+        ? 2.3 Inclusão digital qualificada e mediação humana 
+    3. Desenvolvimento do modelo proposto 
+        ? 3.1 Modelo de inovação social orientado por ciclos de aprendizagem 
+        ? 3.2 Metodologia do programa 
+        ? 3.3 Trilhas de aprendizagem 
+        ? 3.4 Papel do mentor 
+        ? 3.5 Teoria da mudança 
+        ? 3.6 Modelo lógico de execução 
+        ? 3.7 Governança do programa 
+        ? 3.8 Formação e desenvolvimento dos mentores 
+        ? 3.9 Plano de capacitação dos participantes 
+    4. Público-alvo e impacto social 
+    5. Prova de conceito e viabilidade técnica 
+        ? 5.1 Gestão de riscos 
+        ? 5.2 Sustentabilidade institucional 
+    6. Roadmap de implantação 
+    7. Indicadores de acompanhamento 
+        ? 7.1 Índice de Autonomia Digital 
+        ? 7.2 Avaliação de impacto social 
+        ? 7.3 Contribuição para os Objetivos de Desenvolvimento Sustentável 
+    8. Conclusões e resultados esperados 
+    9. Referências 
+    10. Controle de submissão 
+
+1 Introdução
+A transformação digital do Estado brasileiro ampliou significativamente a disponibilidade de serviços públicos acessíveis por meios eletrônicos. Aplicativos, portais governamentais e plataformas digitais passaram a desempenhar papel central na relação entre cidadãos e instituições públicas, oferecendo maior agilidade, eficiência e conveniência.
+Entretanto, a expansão da oferta digital também evidenciou um desafio persistente: a existência de grupos sociais que permanecem excluídos dos benefícios proporcionados pela transformação digital. Em muitos casos, a exclusão não decorre apenas da ausência de acesso à internet ou a equipamentos tecnológicos, mas também da falta de conhecimentos, habilidades e confiança para utilizar esses recursos de forma segura e produtiva.
+Essa realidade afeta diretamente a cidadania, uma vez que limita o acesso a serviços públicos essenciais, oportunidades educacionais e mecanismos de participação social. Além disso, impacta a empregabilidade, considerando que competências digitais básicas passaram a constituir requisito crescente para inserção e permanência no mercado de trabalho.
+Nesse contexto, torna-se necessário desenvolver iniciativas capazes de superar a lógica tradicional de oferta isolada de cursos ou conteúdos digitais, adotando abordagens que combinem formação, acompanhamento e aplicação prática do conhecimento.
+A proposta apresentada neste trabalho consiste na criação de um programa contínuo de mentoria em cidadania digital e tecnologia aplicada, estruturado sobre três pilares fundamentais: trilhas de aprendizagem, acompanhamento personalizado por mentores e replicabilidade institucional.
+O modelo proposto utiliza ativos já existentes no Serpro, incluindo a plataforma Serpro Cidadão Digital, infraestrutura física disponível e conhecimento técnico acumulado por seus profissionais, transformando esses recursos em instrumentos de geração de valor público.
+A iniciativa também dialoga com experiências recentes de inclusão digital conduzidas pelo Serpro, especialmente ações voltadas para jovens e adultos em situação de vulnerabilidade social, demonstrando potencial para sistematização, ampliação e replicação em diferentes contextos.
+Mais do que promover acesso à tecnologia, a proposta busca fortalecer a autonomia dos participantes, ampliar oportunidades de empregabilidade e contribuir para a construção de uma cultura digital mais inclusiva e cidadã.
+
+1.1 Inclusão digital, cidadania e desenvolvimento de capacidades
+A compreensão contemporânea da inclusão digital ultrapassa a simples disponibilização de equipamentos tecnológicos ou conexão à internet. Estudos realizados nas últimas décadas indicam que a efetiva participação na sociedade digital depende de um conjunto mais amplo de competências relacionadas ao uso, compreensão e apropriação crítica das tecnologias.
+Segundo Castells (1999), a sociedade contemporânea organiza-se cada vez mais em torno de redes de informação, nas quais a capacidade de acessar, interpretar e utilizar conhecimentos digitais influencia diretamente oportunidades de desenvolvimento econômico, social e cultural. Nesse cenário, indivíduos com baixa proficiência digital tendem a enfrentar dificuldades adicionais para participar plenamente da vida social e produtiva.
+Lévy (1999) argumenta que a expansão da cibercultura produz novas formas de produção e circulação do conhecimento, exigindo dos indivíduos competências relacionadas à navegação, seleção, interpretação e compartilhamento de informações. Assim, o simples acesso aos conteúdos disponíveis não garante aprendizagem significativa nem autonomia digital.
+Sob a perspectiva educacional, Freire (1996) destaca a importância da mediação humana nos processos de aprendizagem. Para o autor, a construção do conhecimento ocorre por meio do diálogo, da problematização da realidade e do desenvolvimento da autonomia dos sujeitos. Embora formuladas antes da popularização da internet, essas reflexões permanecem relevantes para iniciativas de inclusão digital voltadas a públicos vulneráveis.
+A abordagem das capacidades proposta por Nussbaum (2011) também contribui para a compreensão do tema. Segundo essa perspectiva, o desenvolvimento humano deve ser analisado a partir das oportunidades concretas que as pessoas possuem para exercer suas potencialidades. Nesse sentido, a inclusão digital pode ser entendida como expansão de capacidades relacionadas à educação, ao trabalho, à cidadania e à participação social.
+Com base nesses referenciais, este trabalho compreende a inclusão digital como um processo integrado de desenvolvimento de competências técnicas, cognitivas e socioemocionais que permitam aos cidadãos utilizar tecnologias digitais de forma autônoma, segura e produtiva.
+
+2 Justificativa e alinhamento estratégico
+A transformação digital tem potencial para ampliar o acesso da população a serviços públicos, oportunidades educacionais e mecanismos de participação social. Contudo, esse potencial somente se concretiza quando os cidadãos possuem condições efetivas de utilizar as tecnologias disponíveis.
+Nesse contexto, programas de inclusão digital assumem papel estratégico na redução de desigualdades e na promoção da cidadania. Mais do que oferecer acesso a recursos tecnológicos, essas iniciativas contribuem para o desenvolvimento de competências necessárias à participação plena na sociedade contemporânea.
+A proposta apresentada diferencia-se por combinar formação técnica, acompanhamento individualizado e utilização de ativos institucionais já existentes, permitindo a construção de um modelo sustentável, replicável e alinhado aos objetivos estratégicos do Serpro.
+Além de atender demandas sociais concretas, a iniciativa fortalece o posicionamento institucional da empresa como agente de transformação digital inclusiva, ampliando sua contribuição para a geração de valor público.
+
+2.1 Conexão com a agenda ESG
+O programa contribui diretamente para o fortalecimento do pilar Social da agenda ESG ao promover ações voltadas à redução de desigualdades e ampliação de oportunidades para públicos historicamente excluídos dos benefícios da transformação digital.
+A iniciativa favorece a democratização do acesso ao conhecimento tecnológico, amplia a autonomia dos participantes e fortalece competências relacionadas à cidadania digital e à empregabilidade.
+Adicionalmente, o programa contribui para disseminar práticas de uso responsável da tecnologia, incluindo aspectos relacionados à proteção de dados pessoais, segurança da informação e prevenção de fraudes digitais.
+Outro aspecto relevante refere-se ao aproveitamento eficiente de recursos institucionais já disponíveis, reduzindo a necessidade de investimentos estruturais significativos e favorecendo a sustentabilidade das ações ao longo do tempo.
+
+2.2 Alinhamento com o planejamento estratégico do Serpro
+O Serpro possui papel central na transformação digital do Estado brasileiro e vem ampliando sua atuação em iniciativas relacionadas à inclusão digital e à geração de impacto social.
+A proposta contribui diretamente para os objetivos institucionais associados à promoção da inclusão digital, fortalecendo indicadores relacionados à ampliação do acesso da população aos benefícios da transformação tecnológica.
+Ao utilizar a plataforma Serpro Cidadão Digital como base para as trilhas formativas, a iniciativa também potencializa investimentos já realizados pela organização, ampliando seu alcance e efetividade.
+Outro elemento de alinhamento estratégico está relacionado ao desenvolvimento de competências internas. A participação de empregados como mentores voluntários favorece o fortalecimento de habilidades de liderança, comunicação, empatia e trabalho colaborativo, gerando benefícios simultâneos para a organização e para a sociedade.
+
+2.3 Inclusão digital qualificada e mediação humana
+Diversas iniciativas de inclusão digital concentraram historicamente seus esforços na oferta de infraestrutura tecnológica ou em cursos de curta duração. Embora relevantes, tais estratégias nem sempre produzem resultados sustentáveis em termos de autonomia digital e utilização prática dos conhecimentos adquiridos.
+Pesquisas e experiências recentes demonstram que a aprendizagem de competências digitais tende a ser mais efetiva quando acompanhada por mecanismos de apoio contínuo, orientação personalizada e aplicação prática em situações reais do cotidiano.
+Por essa razão, a proposta adota o conceito de inclusão digital qualificada, compreendida como um processo que integra acesso, formação, acompanhamento e desenvolvimento progressivo da autonomia dos participantes.
+O principal diferencial da iniciativa reside justamente na incorporação da mentoria como componente estruturante do processo formativo. Nesse modelo, o participante não atua apenas como receptor de conteúdo, mas como protagonista de uma trajetória acompanhada de aprendizagem e desenvolvimento.
+A presença do mentor contribui para reduzir barreiras de aprendizagem, aumentar a permanência dos participantes, fortalecer a confiança no uso das tecnologias e ampliar as possibilidades de aplicação prática dos conhecimentos adquiridos.
+
+3 Desenvolvimento do modelo proposto
+3.1 Modelo de inovação social orientado por ciclos de aprendizagem
+A proposta adota um modelo de inovação social orientado por ciclos contínuos de aprendizagem, aperfeiçoamento e replicação. Essa abordagem parte do entendimento de que soluções voltadas à inclusão digital devem ser capazes de adaptar-se às características dos públicos atendidos, às transformações tecnológicas e às especificidades dos territórios onde são implementadas.
+Diferentemente de programas estruturados exclusivamente como cursos formais, o modelo proposto combina capacitação, acompanhamento individualizado, monitoramento de resultados e melhoria contínua. Essa combinação favorece a construção de soluções mais aderentes às necessidades reais dos participantes e amplia as possibilidades de geração de impacto social.
+O programa também incorpora elementos típicos de processos de inovação social, tais como experimentação em pequena escala, coleta sistemática de feedback, validação progressiva da metodologia e disseminação de boas práticas. A partir dessa lógica, cada ciclo formativo produz aprendizados que podem ser incorporados às edições subsequentes, fortalecendo gradualmente a maturidade do modelo.
+Outro aspecto relevante é a valorização dos ativos institucionais existentes. Em vez de demandar investimentos significativos em novas estruturas, a proposta busca potencializar recursos já disponíveis, como ambientes de aprendizagem, conteúdos digitais, laboratórios, redes de relacionamento e conhecimentos especializados dos empregados do Serpro.
+Essa estratégia contribui para aumentar a viabilidade operacional da iniciativa, reduzir custos de implantação e favorecer sua sustentabilidade ao longo do tempo.
+3.2 Metodologia do programa
+A metodologia proposta está organizada em ciclos formativos de curta duração, com forte componente prático e acompanhamento contínuo dos participantes.
+A escolha dessa abordagem decorre da compreensão de que a aprendizagem de competências digitais ocorre de forma mais efetiva quando associada à resolução de problemas concretos e à aplicação imediata dos conhecimentos adquiridos.
+O programa deverá operar com turmas reduzidas, preferencialmente compostas por 10 a 20 participantes, permitindo maior interação entre mentores e alunos e favorecendo o acompanhamento individualizado.
+Os ciclos poderão ser desenvolvidos ao longo de um ou dois meses, com encontros presenciais semanais ou quinzenais, conforme a disponibilidade dos parceiros locais e dos públicos atendidos.
+Cada ciclo será composto pelas seguintes etapas:
+Diagnóstico inicial
+Identificação do perfil dos participantes, conhecimentos prévios, expectativas, necessidades e dificuldades relacionadas ao uso de tecnologias digitais.
+Nivelamento
+Oferta de conteúdos introdutórios voltados à construção de uma base comum de competências digitais.
+Desenvolvimento das trilhas formativas
+Execução dos conteúdos específicos previstos em cada trilha de aprendizagem.
+Mentoria e acompanhamento
+Atuação dos mentores no apoio às dificuldades individuais e no incentivo à continuidade do processo de aprendizagem.
+Avaliação e consolidação
+Aplicação de instrumentos de avaliação, coleta de feedback e identificação de oportunidades de melhoria.
+A metodologia privilegia estratégias pedagógicas participativas, valorizando a experiência prévia dos participantes e promovendo aprendizagem baseada em situações reais do cotidiano.
+
+3.3 Trilhas de aprendizagem
+As trilhas de aprendizagem constituem o núcleo pedagógico do programa e foram concebidas para atender diferentes perfis de participantes, respeitando níveis distintos de familiaridade com tecnologias digitais.
+A estrutura modular permite adaptações conforme características do público atendido, sem comprometer a coerência metodológica do programa.
+Trilha 1 – Primeiros passos no mundo digital
+Esta trilha destina-se principalmente a participantes com pouca ou nenhuma experiência no uso de tecnologias digitais.
+Seu objetivo é desenvolver competências básicas relacionadas à utilização de dispositivos eletrônicos, navegação na internet e acesso a serviços digitais.
+Conteúdos sugeridos:
+    • utilização básica do computador; 
+    • organização de arquivos e pastas; 
+    • navegação na internet; 
+    • criação e uso de contas de e-mail; 
+    • acesso a plataformas digitais; 
+    • comunicação por aplicativos e ferramentas online. 
+Além desses conteúdos, a trilha contempla temas relacionados à cidadania e à segurança digital:
+    • prevenção a golpes eletrônicos; 
+    • identificação de tentativas de fraude; 
+    • proteção de dados pessoais; 
+    • reconhecimento de desinformação; 
+    • boas práticas de navegação segura; 
+    • segurança digital para famílias. 
+O objetivo é promover não apenas acesso à tecnologia, mas também condições para seu uso consciente e responsável.
+
+Trilha 2 – Produtividade e empregabilidade
+A segunda trilha concentra-se no desenvolvimento de competências digitais relacionadas à educação, ao trabalho e à organização pessoal.
+Considerando o crescente papel das tecnologias nos processos seletivos e nas atividades profissionais, essa trilha busca ampliar a capacidade dos participantes de utilizar ferramentas digitais para fins produtivos.
+Conteúdos sugeridos:
+    • elaboração de currículos; 
+    • utilização de plataformas de recrutamento; 
+    • comunicação profissional; 
+    • organização de documentos digitais; 
+    • introdução a editores de texto; 
+    • noções básicas de planilhas eletrônicas; 
+    • armazenamento em nuvem; 
+    • participação em reuniões virtuais; 
+    • pesquisa de oportunidades de formação e trabalho. 
+A proposta é contribuir para a ampliação da empregabilidade digital dos participantes, fortalecendo competências cada vez mais valorizadas no mercado de trabalho.
+
+Trilha 3 – Futuro Tech
+A terceira trilha possui caráter exploratório e visa aproximar os participantes de temas emergentes relacionados à transformação digital.
+Seu foco não é a formação técnica especializada, mas a ampliação do repertório e da compreensão sobre tendências tecnológicas contemporâneas.
+Conteúdos sugeridos:
+    • introdução à inteligência artificial; 
+    • conceitos básicos de dados e análise de informações; 
+    • computação em nuvem; 
+    • automação de processos; 
+    • profissões digitais; 
+    • transformação digital no setor público; 
+    • inovação tecnológica e sociedade. 
+Ao apresentar esses temas em linguagem acessível, a trilha busca despertar interesse por novas oportunidades de formação e desenvolvimento profissional.
+
+3.4 Papel do mentor
+O mentor constitui elemento central da proposta e representa seu principal diferencial em relação a iniciativas tradicionais de capacitação digital.
+Enquanto o instrutor convencional concentra-se predominantemente na transmissão de conteúdos, o mentor atua como mediador do processo de aprendizagem, apoiando os participantes na superação de dificuldades específicas e incentivando a aplicação prática dos conhecimentos adquiridos.
+Sua atuação inclui:
+    • acolher participantes; 
+    • identificar dificuldades individuais; 
+    • orientar estratégias de aprendizagem; 
+    • estimular a continuidade dos estudos; 
+    • apoiar a resolução de problemas concretos; 
+    • promover confiança no uso das tecnologias. 
+A presença do mentor é especialmente relevante em contextos de vulnerabilidade social, nos quais muitos participantes enfrentam barreiras relacionadas à insegurança, baixa autoestima educacional ou experiências anteriores de fracasso escolar.
+Nesse cenário, a mentoria contribui para reduzir evasão, fortalecer o engajamento e ampliar as possibilidades de sucesso do processo formativo.
+Além dos benefícios gerados para os participantes, a atuação como mentor favorece o desenvolvimento de competências socioemocionais relevantes para os empregados voluntários, incluindo:
+    • liderança; 
+    • empatia; 
+    • comunicação; 
+    • escuta ativa; 
+    • trabalho colaborativo; 
+    • capacidade de adaptação. 
+Dessa forma, a iniciativa produz valor simultaneamente para a sociedade e para a organização.
+
+3.5 Teoria da mudança
+A teoria da mudança do programa estabelece a relação lógica entre problemas identificados, ações desenvolvidas e impactos esperados.
+O ponto de partida é o reconhecimento de que a exclusão digital contribui para a manutenção de desigualdades sociais e limita o acesso da população a direitos, oportunidades e serviços.
+Muitos cidadãos enfrentam dificuldades para utilizar plataformas digitais governamentais, acessar oportunidades educacionais, participar de processos seletivos ou proteger-se adequadamente de riscos presentes no ambiente online.
+O programa propõe enfrentar essas barreiras por meio da combinação entre trilhas formativas e mentoria contínua.
+Tabela 1 – Teoria da mudança do programa
+Problema identificado	Intervenção proposta	Resultado intermediário	Impacto esperado
+Baixa proficiência digital	Trilhas de aprendizagem	Ampliação das competências digitais	Inclusão digital
+Dificuldade de acesso a serviços públicos	Capacitação prática	Maior autonomia	Exercício da cidadania
+Baixa empregabilidade	Formação para o trabalho digital	Melhoria da preparação profissional	Ampliação de oportunidades
+Insegurança digital	Educação para segurança online	Comportamentos mais seguros	Redução de vulnerabilidades
+Baixa confiança no uso de tecnologia	Mentoria personalizada	Aumento da autoconfiança	Participação digital ampliada
+A teoria da mudança permite explicitar os mecanismos pelos quais as atividades propostas podem gerar resultados e impactos sociais mensuráveis.
+
+3.6 Modelo lógico de execução
+Para fortalecer a gestão e a avaliação do programa, recomenda-se a utilização de um modelo lógico de execução.
+Esse instrumento permite organizar a relação entre recursos mobilizados, atividades desenvolvidas, produtos gerados e resultados esperados.
+Tabela 2 – Modelo lógico do programa
+Insumos	Atividades	Produtos	Resultados
+Plataforma Serpro Cidadão Digital	Oferta de trilhas formativas	Participantes capacitados	Ampliação do letramento digital
+Infraestrutura existente	Oficinas e encontros presenciais	Turmas executadas	Inclusão digital
+Mentores voluntários	Acompanhamento individual	Planos de desenvolvimento	Maior autonomia
+Parceiros institucionais	Mobilização e seleção de participantes	Ampliação do alcance	Escalabilidade
+Instrumentos de avaliação	Diagnósticos e monitoramento	Base de evidências	Gestão orientada por resultados
+A adoção desse modelo favorece transparência, monitoramento e melhoria contínua.
+
+3.7 Governança do programa
+A governança constitui elemento fundamental para garantir sustentabilidade, qualidade e replicabilidade.
+A proposta prevê três níveis de atuação:
+Nível estratégico
+Responsável pela definição de diretrizes gerais, metas e prioridades.
+Principais atribuições:
+    • definição de objetivos; 
+    • acompanhamento de indicadores; 
+    • articulação institucional; 
+    • alinhamento com estratégias organizacionais. 
+Nível tático
+Responsável pela coordenação das ações locais.
+Principais atribuições:
+    • organização das turmas; 
+    • acompanhamento dos mentores; 
+    • consolidação de resultados; 
+    • suporte operacional. 
+Nível operacional
+Responsável pela execução direta das atividades.
+Principais atribuições:
+    • condução dos encontros; 
+    • aplicação das trilhas; 
+    • acompanhamento dos participantes; 
+    • coleta de informações para avaliação. 
+Essa estrutura busca combinar padronização metodológica com flexibilidade operacional.
+
+3.8 Formação e desenvolvimento dos mentores
+Para assegurar qualidade e uniformidade na atuação dos mentores, recomenda-se a implementação de uma trilha específica de preparação.
+Essa formação deverá contemplar conteúdos relacionados a:
+    • comunicação acessível; 
+    • escuta ativa; 
+    • princípios da educação de jovens e adultos; 
+    • diversidade e inclusão; 
+    • mediação pedagógica; 
+    • segurança digital; 
+    • cidadania digital; 
+    • ética e proteção de dados. 
+A preparação prévia contribui para ampliar a efetividade das ações e fortalecer a experiência dos participantes.
+Além disso, a atuação como mentor pode integrar estratégias institucionais de desenvolvimento de pessoas, valorizando competências comportamentais relevantes para o ambiente corporativo contemporâneo.
+
+3.9 Plano de capacitação dos participantes
+A progressão formativa deverá respeitar os diferentes níveis de conhecimento dos participantes e favorecer a construção gradual da autonomia digital.
+Tabela 3 – Progressão formativa sugerida
+Etapa	Objetivo principal	Resultado esperado
+Diagnóstico	Identificar necessidades e conhecimentos prévios	Perfil inicial do participante
+Nivelamento	Construir competências básicas	Familiarização com tecnologias
+Aplicação prática	Resolver situações reais	Desenvolvimento de autonomia
+Mentoria	Apoiar dificuldades específicas	Consolidação da aprendizagem
+Avaliação final	Verificar evolução	Evidências de impacto
+Essa estrutura busca assegurar coerência metodológica e favorecer resultados sustentáveis.
+
+4 Público-alvo e impacto social
+5 Prova de conceito e viabilidade técnica
+6 Roadmap de implantação
+
+4 Público-alvo e impacto social
+A efetividade de programas de inclusão digital depende, em grande medida, da capacidade de compreender as características, necessidades e desafios dos públicos atendidos. Nesse sentido, a proposta adota uma segmentação que permite adequar linguagem, metodologias e estratégias de acompanhamento às especificidades dos participantes.
+O programa foi concebido para atender prioritariamente pessoas que enfrentam barreiras de acesso, utilização ou apropriação das tecnologias digitais, reconhecendo que tais barreiras podem decorrer de fatores educacionais, econômicos, geracionais ou socioculturais.
+A segmentação proposta está organizada em três grupos principais.
+4.1 Público externo prioritário
+O primeiro grupo é composto por cidadãos em situação de vulnerabilidade social ou com baixa proficiência digital.
+Entre os públicos potencialmente atendidos destacam-se:
+    • estudantes da Educação de Jovens e Adultos (EJA); 
+    • pessoas em processo de reinserção educacional; 
+    • moradores de comunidades periféricas; 
+    • trabalhadores com baixa familiaridade tecnológica; 
+    • beneficiários de programas sociais; 
+    • pessoas em busca de qualificação profissional; 
+    • adultos e idosos interessados em ampliar sua autonomia digital. 
+A escolha desses públicos decorre da compreensão de que a exclusão digital frequentemente se associa a outras formas de desigualdade, potencializando dificuldades de acesso à educação, ao trabalho e aos serviços públicos.
+Ao ampliar competências digitais desses grupos, o programa contribui para reduzir barreiras de participação social e econômica.
+
+4.2 Público interno ampliado
+O segundo grupo contempla colaboradores terceirizados do Serpro e seus familiares.
+Embora integrem o cotidiano institucional, muitos desses profissionais enfrentam desafios semelhantes aos observados em outros segmentos da população, especialmente no que se refere ao acesso a oportunidades de formação continuada.
+A inclusão desse público gera benefícios adicionais para a organização ao fortalecer ações de responsabilidade social e ampliar o alcance das iniciativas de desenvolvimento humano.
+Além disso, possibilita a construção de ambientes organizacionais mais inclusivos e alinhados aos princípios da agenda ESG.
+
+4.3 Agentes transformadores
+O terceiro grupo é composto pelos empregados do Serpro que atuam como mentores voluntários.
+Embora não sejam beneficiários diretos das ações de inclusão digital, esses profissionais experimentam importantes ganhos decorrentes da participação no programa.
+Entre os benefícios potenciais destacam-se:
+    • desenvolvimento de liderança; 
+    • aprimoramento da comunicação interpessoal; 
+    • fortalecimento da empatia; 
+    • ampliação da capacidade de trabalho em equipe; 
+    • desenvolvimento de competências pedagógicas; 
+    • fortalecimento do senso de propósito institucional. 
+Assim, a proposta promove uma dinâmica de benefícios mútuos, na qual participantes e mentores vivenciam processos simultâneos de aprendizagem e desenvolvimento.
+
+4.4 Empregabilidade digital como vetor de inclusão social
+A crescente digitalização das atividades econômicas vem modificando significativamente os requisitos exigidos pelo mercado de trabalho.
+Atividades que anteriormente eram realizadas presencialmente passaram a ocorrer em ambientes digitais, incluindo:
+    • processos seletivos; 
+    • elaboração e envio de currículos; 
+    • comunicação profissional; 
+    • cursos de qualificação; 
+    • entrevistas de emprego; 
+    • atividades administrativas; 
+    • trabalho remoto. 
+Nesse contexto, a falta de competências digitais pode representar obstáculo relevante para inserção e permanência no mercado de trabalho.
+A exclusão digital deixa de ser apenas uma limitação tecnológica e passa a constituir fator de exclusão econômica e social.
+A proposta reconhece essa realidade ao incorporar conteúdos relacionados à empregabilidade em suas trilhas formativas.
+O objetivo não é substituir programas tradicionais de qualificação profissional, mas ampliar as condições para que os participantes possam acessar oportunidades existentes e desenvolver trajetórias de aprendizagem contínua.
+Ao fortalecer competências relacionadas ao uso produtivo das tecnologias, o programa contribui para ampliar oportunidades de geração de renda, empregabilidade e desenvolvimento pessoal.
+
+4.5 Impactos esperados
+Os impactos esperados podem ser analisados em três dimensões complementares.
+Impactos sociais
+    • ampliação da autonomia digital; 
+    • aumento do acesso a serviços públicos digitais; 
+    • fortalecimento da cidadania; 
+    • redução de vulnerabilidades associadas ao ambiente digital; 
+    • ampliação da inclusão produtiva. 
+Impactos organizacionais
+    • fortalecimento da cultura de compartilhamento de conhecimento; 
+    • desenvolvimento de competências socioemocionais; 
+    • valorização do voluntariado corporativo; 
+    • ampliação do engajamento dos empregados. 
+Impactos institucionais
+    • fortalecimento da imagem do Serpro como agente de transformação social; 
+    • ampliação da geração de valor público; 
+    • fortalecimento da agenda ESG; 
+    • contribuição para metas de inclusão digital previstas no planejamento estratégico. 
+Essa combinação de resultados reforça a capacidade da proposta de produzir benefícios simultaneamente para a sociedade e para a organização.
+
+5 Prova de conceito e viabilidade técnica
+A viabilidade da proposta é fortalecida pela existência de experiências institucionais que demonstram a capacidade do Serpro de atuar em iniciativas de inclusão digital voltadas a públicos em situação de vulnerabilidade.
+Entre essas experiências destaca-se o projeto SEJA-TEC, desenvolvido na Regional Belo Horizonte em parceria com a Educação de Jovens e Adultos.
+É importante ressaltar que o programa de mentoria contínua proposto neste trabalho não corresponde ao SEJA-TEC nem constitui sua expansão automática. Trata-se de uma iniciativa distinta, ainda não implantada, que utiliza aprendizados obtidos em experiências anteriores para estruturar um modelo institucional inovador e replicável.
+Sob essa perspectiva, o SEJA-TEC funciona como evidência preliminar de viabilidade operacional, demonstrando a possibilidade de mobilização de infraestrutura, parceiros e recursos humanos em ações voltadas à inclusão digital.
+A experiência também evidencia a existência de demanda social por iniciativas que articulem educação, tecnologia e cidadania.
+
+5.1 Elementos de viabilidade
+A proposta apresenta condições favoráveis de implementação em razão de quatro fatores principais.
+Infraestrutura disponível
+O programa pode utilizar espaços físicos já existentes, como laboratórios de informática, salas de treinamento e ambientes educacionais presentes nas regionais do Serpro ou em instituições parceiras.
+Conteúdo já disponível
+A existência da plataforma Serpro Cidadão Digital reduz significativamente a necessidade de desenvolvimento de novos conteúdos, permitindo concentrar esforços em adaptação pedagógica e acompanhamento dos participantes.
+Capital humano especializado
+O Serpro reúne profissionais com elevado nível de conhecimento técnico, capazes de atuar como mentores voluntários e multiplicadores.
+Possibilidade de parcerias
+A proposta permite articulação com escolas, instituições de ensino, organizações sociais, associações comunitárias e órgãos públicos interessados em ações de inclusão digital.
+Esses fatores contribuem para reduzir barreiras de implantação e ampliar a sustentabilidade da iniciativa.
+
+5.2 Gestão de riscos
+A implementação de qualquer programa social envolve incertezas e desafios que devem ser considerados desde a fase de planejamento.
+A identificação prévia de riscos permite a adoção de medidas preventivas e aumenta a probabilidade de sucesso da iniciativa.
+Tabela 4 – Matriz simplificada de riscos
+Risco	Probabilidade	Impacto	Estratégia de mitigação
+Baixa adesão de participantes	Média	Alta	Fortalecimento de parcerias e mobilização comunitária
+Evasão durante o ciclo formativo	Média	Alta	Mentoria contínua e acompanhamento individualizado
+Disponibilidade reduzida de mentores	Média	Média	Formação permanente de novos voluntários
+Diferenças significativas de conhecimento prévio	Alta	Média	Aplicação de diagnóstico inicial
+Limitações de infraestrutura local	Baixa	Média	Utilização de espaços parceiros
+Dificuldade de mensuração de impacto	Média	Média	Definição prévia de indicadores e instrumentos de avaliação
+A gestão sistemática desses riscos contribui para aumentar a robustez do programa e reduzir vulnerabilidades operacionais.
+
+5.3 Sustentabilidade institucional
+Um dos principais diferenciais da proposta reside em sua sustentabilidade.
+Diferentemente de iniciativas que dependem de investimentos significativos em infraestrutura ou contratação de equipes especializadas, o modelo proposto baseia-se prioritariamente na utilização de ativos institucionais já disponíveis.
+Entre esses ativos destacam-se:
+    • plataforma Serpro Cidadão Digital; 
+    • infraestrutura física existente; 
+    • conhecimento técnico dos empregados; 
+    • redes de relacionamento institucional; 
+    • experiências acumuladas em projetos de inclusão digital. 
+Essa característica favorece a continuidade das ações mesmo em cenários de restrição orçamentária.
+Além disso, o programa foi concebido para crescer de forma gradual, permitindo expansão compatível com a disponibilidade de recursos humanos e institucionais.
+A escalabilidade ocorre por meio da replicação da metodologia, e não pela ampliação proporcional de estruturas físicas ou investimentos financeiros.
+
+6 Roadmap de implantação
+A implantação do programa pode ocorrer de forma progressiva, permitindo validação da metodologia antes de sua expansão para novos contextos.
+O roadmap proposto está organizado em três fases principais.
+Fase 1 – Planejamento e estruturação
+Nesta etapa são desenvolvidas as atividades preparatórias necessárias para implementação do programa.
+Principais ações:
+    • definição da governança; 
+    • consolidação da metodologia; 
+    • preparação das trilhas formativas; 
+    • seleção e capacitação de mentores; 
+    • estabelecimento de parcerias locais; 
+    • definição de indicadores. 
+Entregas esperadas
+    • plano de execução; 
+    • materiais de apoio; 
+    • equipe de mentores preparada; 
+    • instrumentos de avaliação definidos. 
+
+Fase 2 – Execução do piloto
+A segunda fase corresponde à implementação das primeiras turmas.
+Seu objetivo principal é validar processos, identificar oportunidades de melhoria e produzir evidências iniciais de impacto.
+Principais ações:
+    • realização dos diagnósticos iniciais; 
+    • execução das trilhas formativas; 
+    • acompanhamento dos participantes; 
+    • aplicação de avaliações; 
+    • coleta de feedback. 
+Entregas esperadas
+    • turmas concluídas; 
+    • base inicial de indicadores; 
+    • relatório de lições aprendidas; 
+    • recomendações de aperfeiçoamento. 
+
+Fase 3 – Consolidação e expansão
+Após validação do piloto, inicia-se o processo de consolidação metodológica e preparação para replicação.
+Principais ações:
+    • revisão da metodologia; 
+    • sistematização de boas práticas; 
+    • elaboração de guia de replicação; 
+    • compartilhamento de resultados; 
+    • expansão para novas regionais e parceiros. 
+Entregas esperadas
+    • metodologia consolidada; 
+    • manual de implementação; 
+    • modelo replicável; 
+    • ampliação do alcance institucional. 
+
+6.1 Estratégia de alcance externo e fortalecimento institucional
+A ampliação do alcance do programa poderá ser favorecida pela participação em redes, fóruns e iniciativas relacionadas à inclusão digital, cidadania digital e desenvolvimento de competências tecnológicas.
+Entre as ações recomendadas destacam-se:
+    • divulgação de resultados em eventos técnicos; 
+    • participação em chamadas de boas práticas; 
+    • articulação com instituições educacionais; 
+    • fortalecimento de parcerias locais; 
+    • produção de relatórios de impacto social. 
+Essas iniciativas contribuem para ampliar a visibilidade do programa, fortalecer sua legitimidade e estimular processos de aprendizagem institucional.
+Além disso, favorecem a construção de um portfólio de evidências capaz de apoiar futuras decisões relacionadas à expansão e ao aperfeiçoamento da proposta.
+
+7 Indicadores de acompanhamento
+A mensuração de resultados constitui elemento essencial para a gestão, o aperfeiçoamento e a sustentabilidade de iniciativas de inclusão digital. Além de permitir acompanhamento da execução, os indicadores oferecem evidências sobre a efetividade das ações desenvolvidas e subsidiam processos de tomada de decisão.
+No contexto da proposta apresentada, a avaliação não deve se limitar a indicadores quantitativos de participação, mas contemplar também dimensões relacionadas à autonomia digital, cidadania, empregabilidade e impacto social.
+Essa abordagem está alinhada com a compreensão de que programas de inclusão digital produzem valor não apenas pela quantidade de pessoas atendidas, mas principalmente pelas transformações geradas na vida dos participantes.
+
+7.1 Indicadores operacionais
+Os indicadores operacionais permitem acompanhar a execução das atividades e monitorar aspectos relacionados à gestão do programa.
+Tabela 5 – Indicadores operacionais
+Indicador	Descrição
+Número de turmas realizadas	Quantidade de ciclos formativos executados
+Número de participantes inscritos	Total de participantes matriculados
+Taxa de conclusão	Percentual de participantes que concluem o ciclo
+Frequência média	Participação média nos encontros
+Horas de mentoria realizadas	Tempo dedicado pelos mentores
+Número de mentores envolvidos	Quantidade de empregados voluntários participantes
+Número de instituições parceiras	Organizações envolvidas na execução
+Esses indicadores permitem avaliar alcance, capacidade operacional e eficiência da execução.
+
+7.2 Índice de Autonomia Digital (IAD)
+Para fortalecer a mensuração de resultados, propõe-se a utilização de um Índice de Autonomia Digital (IAD), concebido como instrumento de avaliação da evolução dos participantes ao longo do programa.
+O IAD não pretende substituir avaliações qualitativas, mas complementar os mecanismos de monitoramento existentes, oferecendo uma medida estruturada da progressão dos participantes.
+O índice poderá ser construído a partir de cinco dimensões principais.
+Tabela 6 – Estrutura preliminar do Índice de Autonomia Digital
+Dimensão	Aspectos avaliados
+Acesso digital	Utilização básica de dispositivos e internet
+Operação digital	Uso de ferramentas e aplicativos
+Segurança digital	Proteção de dados e prevenção de fraudes
+Cidadania digital	Utilização de serviços públicos digitais
+Empregabilidade digital	Uso de ferramentas relacionadas ao trabalho
+Cada dimensão poderá ser avaliada por meio de questionários, atividades práticas ou observação estruturada, permitindo comparação entre diagnóstico inicial e avaliação final.
+A utilização do índice oferece benefícios adicionais, incluindo:
+    • produção de evidências quantitativas de impacto; 
+    • comparabilidade entre diferentes turmas; 
+    • identificação de conteúdos que demandam aperfeiçoamento; 
+    • fortalecimento da gestão baseada em evidências. 
+
+7.3 Avaliação de impacto social
+A avaliação de impacto social busca identificar transformações efetivamente produzidas na vida dos participantes.
+Embora resultados sociais sejam influenciados por múltiplos fatores, a utilização de indicadores específicos permite verificar tendências e evidências associadas à participação no programa.
+Tabela 7 – Indicadores de impacto social
+Dimensão	Indicador sugerido
+Inclusão digital	Evolução do Índice de Autonomia Digital
+Cidadania	Utilização de serviços públicos digitais
+Segurança digital	Adoção de práticas seguras de navegação
+Educação	Continuidade dos estudos ou participação em cursos
+Empregabilidade	Participação em processos seletivos ou atividades produtivas
+Engajamento social	Participação em iniciativas comunitárias ou digitais
+A coleta desses dados poderá ocorrer por meio de questionários, entrevistas, formulários eletrônicos ou acompanhamento amostral de participantes.
+Além dos indicadores quantitativos, recomenda-se o registro de relatos de experiência e estudos de caso, capazes de evidenciar mudanças subjetivas relacionadas à autoconfiança, autonomia e percepção de pertencimento ao universo digital.
+
+7.4 Contribuição para os Objetivos de Desenvolvimento Sustentável
+A Agenda 2030 para o Desenvolvimento Sustentável reconhece o papel estratégico das tecnologias digitais na promoção da inclusão, da educação e da redução das desigualdades.
+Nesse contexto, a proposta apresenta aderência a diversos Objetivos de Desenvolvimento Sustentável (ODS), contribuindo para metas nacionais e internacionais de desenvolvimento humano.
+ODS 4 – Educação de Qualidade
+O programa promove oportunidades de aprendizagem ao longo da vida, ampliando competências digitais necessárias à participação na sociedade contemporânea.
+ODS 8 – Trabalho Decente e Crescimento Econômico
+Ao fortalecer competências relacionadas à empregabilidade digital, a proposta amplia oportunidades de inserção produtiva e desenvolvimento profissional.
+ODS 10 – Redução das Desigualdades
+A priorização de públicos historicamente vulnerabilizados contribui para reduzir assimetrias de acesso ao conhecimento e às oportunidades proporcionadas pela transformação digital.
+ODS 16 – Paz, Justiça e Instituições Eficazes
+Ao ampliar a capacidade dos cidadãos de acessar serviços públicos digitais, o programa fortalece a relação entre Estado e sociedade e favorece o exercício da cidadania.
+Tabela 8 – Relação entre a proposta e os ODS
+ODS	Contribuição do programa
+ODS 4	Desenvolvimento de competências digitais
+ODS 8	Fortalecimento da empregabilidade
+ODS 10	Inclusão de públicos vulneráveis
+ODS 16	Ampliação do acesso a serviços públicos digitais
+A vinculação aos ODS reforça a relevância social da proposta e amplia sua convergência com agendas contemporâneas de desenvolvimento sustentável.
+
+8 Conclusões e resultados esperados
+A transformação digital ampliou significativamente a disponibilidade de serviços, informações e oportunidades mediadas por tecnologias digitais. Contudo, a persistência de desigualdades relacionadas ao acesso, ao uso e à apropriação dessas tecnologias evidencia a necessidade de iniciativas que promovam inclusão digital de forma efetiva e sustentável.
+Este trabalho propôs a estruturação de um programa contínuo de mentoria em cidadania digital e tecnologia aplicada, concebido como modelo institucional replicável para promoção da autonomia digital, fortalecimento da cidadania e ampliação da empregabilidade.
+A proposta diferencia-se por articular três elementos fundamentais: trilhas formativas, acompanhamento personalizado e utilização estratégica de ativos institucionais já existentes. Essa combinação permite superar limitações frequentemente observadas em iniciativas pontuais de capacitação, incorporando mecanismos de apoio contínuo, desenvolvimento progressivo de competências e avaliação de resultados.
+Do ponto de vista institucional, o programa apresenta elevada aderência às estratégias do Serpro relacionadas à inclusão digital, à geração de valor público e à responsabilidade social. Ao mesmo tempo, favorece o desenvolvimento de competências socioemocionais entre os empregados que atuarem como mentores voluntários, fortalecendo cultura de compartilhamento de conhecimento e engajamento organizacional.
+A proposta também demonstra potencial de sustentabilidade, uma vez que utiliza infraestrutura, conteúdos e conhecimentos já disponíveis, reduzindo a necessidade de investimentos adicionais significativos.
+Sob a perspectiva social, espera-se que a iniciativa contribua para:
+    • ampliar a autonomia digital dos participantes; 
+    • fortalecer competências relacionadas à cidadania digital; 
+    • promover utilização mais segura das tecnologias; 
+    • ampliar oportunidades de empregabilidade; 
+    • reduzir barreiras de acesso a serviços públicos digitais; 
+    • estimular trajetórias contínuas de aprendizagem. 
+Em termos de inovação, o principal diferencial reside na transformação de ações isoladas de capacitação em um modelo estruturado de acompanhamento e desenvolvimento, capaz de gerar impactos mensuráveis e replicáveis em diferentes contextos.
+Por fim, a proposta reafirma a compreensão de que inclusão digital não se resume ao acesso às tecnologias, mas envolve a construção de capacidades que permitam aos cidadãos participar plenamente da vida social, econômica e política em uma sociedade cada vez mais mediada pelo digital.
+
+9 Referências
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR 6023: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR 10520: informação e documentação: citações em documentos: apresentação. Rio de Janeiro: ABNT, 2023.
+BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Diário Oficial da União, Brasília, DF, 15 ago. 2018.
+Manuel Castells. A sociedade em rede. São Paulo: Paz e Terra, 1999.
+Paulo Freire. Pedagogia da autonomia: saberes necessários à prática educativa. São Paulo: Paz e Terra, 1996.
+INSTITUTO DE TECNOLOGIA SOCIAL (ITS BRASIL). Metodologia do emprego apoiado. São Paulo: ITS Brasil, 2024.
+Pierre Lévy. Cibercultura. São Paulo: Editora 34, 1999.
+Martha Nussbaum. Creating Capabilities: The Human Development Approach. Cambridge: Harvard University Press, 2011.
+Organização das Nações Unidas. Transformando nosso mundo: a Agenda 2030 para o Desenvolvimento Sustentável. Nova York: ONU, 2015.
+SERPRO. Plataforma Serpro Cidadão Digital. Brasília: Serpro, 2024.
+SERPRO. SEJA-TEC: inclusão digital para jovens e adultos. Belo Horizonte: Serpro, 2025.
+SERPRO. Serpro institucionaliza agenda de responsabilidade social. Brasília: Serpro, 2026.
+SOMAI EDTECH. Pensamento crítico e abordagem pedagógica na educação tecnológica. 2024.
+AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES. Anatel e UNESCO selecionam consultores para projeto de cooperação em Inteligência Artificial. Brasília: Anatel, 2025.
+AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES. Anatel e UNESCO selecionam facilitadores para projeto de conectividade significativa e inserção digital. Brasília: Anatel, 2025.
+
+10 Controle de submissão
+Para atendimento às exigências do regulamento do prêmio, recomenda-se a manutenção de duas versões finais do trabalho:
+Versão anônima
+Destinada à avaliação pela banca examinadora.
+Requisitos:
+    • remoção do nome do autor; 
+    • remoção de minicurrículo; 
+    • ausência de referências que permitam identificação direta da autoria; 
+    • revisão dos metadados do arquivo eletrônico. 
+Versão identificada
+Destinada aos procedimentos administrativos posteriores à avaliação.
+Deverá conter:
+    • nome completo do autor; 
+    • minicurrículo; 
+    • demais informações exigidas pelo regulamento. 
+Checklist de conformidade
+    • Verificação da anonimização do documento; 
+    • Conferência de todas as citações e referências; 
+    • Revisão ortográfica e gramatical; 
+    • Padronização ABNT; 
+    • Conferência das tabelas e figuras; 
+    • Revisão dos metadados do arquivo; 
+    • Adequação ao limite mínimo e máximo de páginas previsto no edital. 
+
+Observação final de orientador acadêmico: após consolidar as quatro partes no template oficial, minha expectativa é que o texto fique na faixa de 14 a 18 páginas em formato ABNT, dependendo de fonte, margens, espaçamento, inserção da figura "Jornada do Aluno Digital" e eventuais quadros adicionais. Antes da submissão, eu recomendaria uma última revisão para inserir citações autor-data ao longo do texto (Castells, Freire, Lévy e Nussbaum) nos trechos teóricos correspondentes, garantindo plena aderência acadêmica.
+Parte superior do formulário
+Parte inferior do formulário
+
